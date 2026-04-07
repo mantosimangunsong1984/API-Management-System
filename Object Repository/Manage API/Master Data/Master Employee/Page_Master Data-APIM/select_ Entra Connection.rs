@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_ Entra Connection</name>
+   <tag></tag>
+   <elementGuidId>c283f2b5-26c0-4897-be68-b50ef9e9fed1</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='employee_connection_filter']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#employee_connection_filter</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#employee_connection_filter</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>0d63c5a1-71cd-4de0-a855-690a006f1b7b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-select</value>
+      <webElementGuid>e74182b0-c8c1-4bd8-bdfe-55760c25a2d7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>employee_connection_filter</value>
+      <webElementGuid>8a476afc-6ada-45fb-a9c9-cdd4e71a76b9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>master_entra_connection_id</value>
+      <webElementGuid>61e98e5a-32d7-4a46-8beb-99782c6f9c3e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                                    - Select Entra Connection -
+                                                                            Entra Connection 1
+                                                                    </value>
+      <webElementGuid>b26d1d63-604e-4a3e-b40c-ffc9a6e81b15</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;employee_connection_filter&quot;)</value>
+      <webElementGuid>3da7841a-9863-41b1-a8d2-b7bfc30b1d24</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='employee_connection_filter']</value>
+      <webElementGuid>ca49e781-8fef-475f-8765-39a19de67f10</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//form[@id='employeeSyncForm']/div[2]/select</value>
+      <webElementGuid>aa278337-3191-44d1-82aa-452cecd8c532</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Koneksi Entra'])[1]/following::select[1]</value>
+      <webElementGuid>3dad193d-aa82-4d7c-9d7a-756f870fa81c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Konfigurasi Sync'])[1]/following::select[2]</value>
+      <webElementGuid>7cf4af04-a367-4bf7-891b-f3e6fd052c2e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Sync profile picture'])[1]/preceding::select[1]</value>
+      <webElementGuid>89df4042-7812-46ad-848e-f360caeb712e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/select</value>
+      <webElementGuid>b6664bce-6ffd-4415-ad55-d0bf1139ffa0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'employee_connection_filter' and @name = 'master_entra_connection_id' and (text() = '
+                                    - Select Entra Connection -
+                                                                            Entra Connection 1
+                                                                    ' or . = '
+                                    - Select Entra Connection -
+                                                                            Entra Connection 1
+                                                                    ')]</value>
+      <webElementGuid>0a82e43a-275d-48c0-9d84-9111154d78f9</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

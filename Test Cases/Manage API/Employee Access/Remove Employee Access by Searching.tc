@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Remove Employee Access by Searching</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>aca729a7-6cb8-469e-a8f6-c9c0cf74ff59</testCaseGuid>
+</TestCaseEntity>

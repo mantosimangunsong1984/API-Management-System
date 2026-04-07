@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Select-API Management                                                                                      API Management 1</name>
+   <tag></tag>
+   <elementGuidId>b5c3b753-b752-4a5b-9b11-85d8f9f9d32a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='application_api_management_id']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#application_api_management_id</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#application_api_management_id</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>682cac8b-1a5d-46df-9a42-5254f3530e43</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-select</value>
+      <webElementGuid>14684feb-68c4-4e1c-a7b5-31bea01a60e0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>api_management_id</value>
+      <webElementGuid>b79854f4-cee6-479b-b9d6-692687bddfed</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>application_api_management_id</value>
+      <webElementGuid>68c6eb22-5154-438e-852c-734d08ae7401</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                                            - Select API Management -
+                                                                                            API Management 1
+                                                                                    </value>
+      <webElementGuid>4f94fe06-b99d-40e7-8d4d-6ecc2002eaa4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;application_api_management_id&quot;)</value>
+      <webElementGuid>7acbaed7-2b8b-444b-b355-70fa34f582c1</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='application_api_management_id']</value>
+      <webElementGuid>3b53c74d-c1a8-4fc2-91e8-aef56c480e59</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//form[@id='applicationForm']/div/select</value>
+      <webElementGuid>ebd2d316-2ef2-4a02-9d6d-cd89ff89953a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='API Management'])[2]/following::select[1]</value>
+      <webElementGuid>a6a29927-8dc9-45d0-91e6-be63d5b6cebc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tambah Master Application'])[1]/following::select[1]</value>
+      <webElementGuid>b1862a66-ee32-431c-81ad-e1e58aad3c19</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='*'])[4]/preceding::select[1]</value>
+      <webElementGuid>c2be832b-b881-4332-b804-a0a7d431df58</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div/select</value>
+      <webElementGuid>4b9718c4-9395-44fe-a630-bdad9b8515a5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@name = 'api_management_id' and @id = 'application_api_management_id' and (text() = '
+                                            - Select API Management -
+                                                                                            API Management 1
+                                                                                    ' or . = '
+                                            - Select API Management -
+                                                                                            API Management 1
+                                                                                    ')]</value>
+      <webElementGuid>c60be002-b62a-406c-836f-43873fd0fbe1</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

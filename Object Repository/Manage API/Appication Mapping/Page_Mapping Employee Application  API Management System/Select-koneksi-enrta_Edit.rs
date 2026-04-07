@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Select-koneksi-enrta_Edit</name>
+   <tag></tag>
+   <elementGuidId>9979b966-ba01-441d-ac5e-332d6fadb22d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='mapping_master_entra_connection_id']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#mapping_master_entra_connection_id</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#mapping_master_entra_connection_id</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>589fbc9b-427f-4407-a3b6-87f572a80a6d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-select</value>
+      <webElementGuid>635cb136-b7a0-4231-b4de-4e8e10087e32</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>master_entra_connection_id</value>
+      <webElementGuid>bf7fdf5e-665d-4524-bd4a-d258c3884056</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>mapping_master_entra_connection_id</value>
+      <webElementGuid>4db0b1fe-4042-4877-a467-c843472c875c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                                    - Select Entra Connection -
+                                                                            Entra Connection 1
+                                                                    </value>
+      <webElementGuid>ca32f05d-0c12-40b0-ba6e-43b054ba7f56</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;mapping_master_entra_connection_id&quot;)</value>
+      <webElementGuid>987df00a-5051-4505-95ea-8fd04bdd9ccf</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='mapping_master_entra_connection_id']</value>
+      <webElementGuid>3215fa73-2573-4f34-a052-5595ae0e8d37</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='mappingConnectionWrapper']/select</value>
+      <webElementGuid>1a92c61a-fbd4-4003-9096-4726b9fc944c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Koneksi Entra'])[1]/following::select[1]</value>
+      <webElementGuid>cfd06e68-6744-4e73-9bcb-d77173182bc0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Master Active Directory'])[1]/following::select[2]</value>
+      <webElementGuid>bc5b0f9b-d99f-488d-a1a1-f4524682e750</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Wajib dipilih jika directory bertipe Entra ID.'])[1]/preceding::select[1]</value>
+      <webElementGuid>cdb51ddc-327e-4030-8c96-8d2443a0926b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Mode Assign Employee'])[1]/preceding::select[1]</value>
+      <webElementGuid>586398d6-123a-4521-81b6-962661019c2a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/select</value>
+      <webElementGuid>e7c6ed87-96d6-4363-bfff-852d45d8c22e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@name = 'master_entra_connection_id' and @id = 'mapping_master_entra_connection_id' and (text() = '
+                                    - Select Entra Connection -
+                                                                            Entra Connection 1
+                                                                    ' or . = '
+                                    - Select Entra Connection -
+                                                                            Entra Connection 1
+                                                                    ')]</value>
+      <webElementGuid>7fa58dbc-7a7f-4005-8f29-7d16f990061c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

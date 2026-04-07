@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_Login Positive_LDAP_Re-login</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f77942bd-7dde-48bc-8a7b-9d2c7a25e44d</testCaseGuid>
+</TestCaseEntity>

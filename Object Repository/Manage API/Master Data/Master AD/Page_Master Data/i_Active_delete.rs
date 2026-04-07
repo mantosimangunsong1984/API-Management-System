@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Active_delete</name>
+   <tag></tag>
+   <elementGuidId>60fea8c7-5482-4a98-8dde-bf35e79dafba</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//table[@id='directoriesTable']/tbody/tr/td[6]/form/button/i</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#directoriesTable > tbody > tr.odd > td:nth-of-type(6) > form.d-inline.delete-form > button.btn.btn-sm.btn-danger.btn-icon.waves-effect.waves-light > i.mdi.mdi-delete</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=row[name=&quot;Entra MMSGI - PT. MMS Group Indonesia (Entra) Domain: mmsgroup.co.id Tenant: 00a9ce18-9518-45ca-a05d-7f0d0d9c59fe Enabled Active 󰏫 󰆴&quot;i] >> form >> internal:role=button</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>2c5fe623-6a04-448c-b379-dad33e49b7bd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mdi mdi-delete</value>
+      <webElementGuid>2f9329c7-322f-46a0-8a60-c4f045ac4eea</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;directoriesTable&quot;)/tbody[1]/tr[@class=&quot;odd&quot;]/td[6]/form[@class=&quot;d-inline delete-form&quot;]/button[@class=&quot;btn btn-sm btn-danger btn-icon waves-effect waves-light&quot;]/i[@class=&quot;mdi mdi-delete&quot;]</value>
+      <webElementGuid>13352fd1-88fe-4edb-a3ce-9109e264da07</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//table[@id='directoriesTable']/tbody/tr/td[6]/form/button/i</value>
+      <webElementGuid>5c169cde-3aad-408e-ab0a-bfd54fba4df3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div/div[2]/div/div/div[2]/div/table/tbody/tr/td[6]/form/button/i</value>
+      <webElementGuid>e027a99e-1963-4e36-8f74-909b10efdbe1</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Unblocked</name>
+   <tag></tag>
+   <elementGuidId>963018fd-d31f-415a-995f-0f2bd464b9f8</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//table[@id='blockTable']/tbody/tr[2]/td[7]/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>span.badge.bg-success</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Unblocked&quot;i >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>134ec86f-64cf-43ca-816f-595f5eb39077</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>badge bg-success</value>
+      <webElementGuid>519041ad-c170-4fa3-8acd-f7f0456f97b9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Unblocked</value>
+      <webElementGuid>0077c6a5-dc87-410d-a199-582397a8c297</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;blockTable&quot;)/tbody[1]/tr[@class=&quot;even&quot;]/td[7]/span[@class=&quot;badge bg-success&quot;]</value>
+      <webElementGuid>d150c62d-955e-40ff-b453-d1b581250f61</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//table[@id='blockTable']/tbody/tr[2]/td[7]/span</value>
+      <webElementGuid>4b79a029-2a5f-4fb9-8e11-01cbb9ff61ab</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Rate limit'])[2]/following::span[1]</value>
+      <webElementGuid>9bcbd785-95b1-490b-aadb-02ac2485b1d3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='hafizh.jafri@mmsgi.co.id'])[1]/following::span[2]</value>
+      <webElementGuid>6541c25b-c1a7-48fc-a854-8c1ae559511e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='hafizh.jafri@mmsgi.co.id'])[2]/preceding::span[1]</value>
+      <webElementGuid>49450085-d5ea-4114-a76d-7271a634df54</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Rate limit'])[3]/preceding::span[1]</value>
+      <webElementGuid>93817cb9-edc7-4830-9332-06307f631281</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Unblocked']/parent::*</value>
+      <webElementGuid>6d2f9bb1-19a6-4cc4-97d0-786d94f792e0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//tr[2]/td[7]/span</value>
+      <webElementGuid>6635db38-f1fc-43a0-b45e-a004f037a410</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Unblocked' or . = 'Unblocked')]</value>
+      <webElementGuid>ade0d5e7-7073-4c69-9deb-e854f6bf833e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

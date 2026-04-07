@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Allow LDAP Login_switch-toggle-slider</name>
+   <tag></tag>
+   <elementGuidId>c9361be3-9ba1-469c-8abf-4c79a2ec9f1f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='main-wrapper']/div[4]/div/div/div/div/div/div[2]/div/div[2]/table/tbody/tr[2]/td[2]/label/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=row[name=&quot;Allow LDAP Login&quot;i] >> span >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>4146d013-873f-42bf-9448-22705557d9a6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>switch-toggle-slider</value>
+      <webElementGuid>131e9e4a-0ec5-4571-b3fd-a0bbc4c1e293</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;main-wrapper&quot;)/div[@class=&quot;content-body&quot;]/div[@class=&quot;container-fluid&quot;]/div[@class=&quot;col-md-12&quot;]/div[@class=&quot;card1 shadow-sm1&quot;]/div[@class=&quot;card-body&quot;]/div[@class=&quot;row g-4&quot;]/div[@class=&quot;col-md-6&quot;]/div[@class=&quot;card h-100 shadow-sm&quot;]/div[@class=&quot;card-body&quot;]/table[@class=&quot;table table-sm align-middle mb-0&quot;]/tbody[1]/tr[2]/td[@class=&quot;text-center&quot;]/label[@class=&quot;switch switch-primary mb-0&quot;]/span[@class=&quot;switch-toggle-slider&quot;]</value>
+      <webElementGuid>44b1dc1a-3a10-4e58-92e5-fcd0780460b8</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='main-wrapper']/div[4]/div/div/div/div/div/div[2]/div/div[2]/table/tbody/tr[2]/td[2]/label/span</value>
+      <webElementGuid>c1647c80-d39d-41ce-ac84-2328d6711cc7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Allow LDAP Login'])[1]/following::span[1]</value>
+      <webElementGuid>0f8c0636-a355-485f-bd8f-80d1a9fc6e63</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Allow Microsoft Login'])[1]/following::span[4]</value>
+      <webElementGuid>0d0a02fc-37ad-4919-8034-d4b314b11d9c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Allow API-Auth Login'])[1]/preceding::span[3]</value>
+      <webElementGuid>b11e9729-1263-40fb-8fda-8b8a3fb3b4fc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Allow DB Login'])[1]/preceding::span[6]</value>
+      <webElementGuid>1bb2ed43-c758-4ae2-a083-a3f4510ef5b7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div[2]/table/tbody/tr[2]/td[2]/label/span</value>
+      <webElementGuid>9de5cab4-9c8f-4239-8e79-c9826ebe64fe</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

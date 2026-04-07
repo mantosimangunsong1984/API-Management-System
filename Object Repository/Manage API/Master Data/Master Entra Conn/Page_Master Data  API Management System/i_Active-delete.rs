@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Active-delete</name>
+   <tag></tag>
+   <elementGuidId>b781087b-a2f8-43ce-a217-d5122acb161a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//table[@id='connectionsTable']/tbody/tr/td[5]/form/button/i</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>td:nth-of-type(5) > form.d-inline.delete-form > button.btn.btn-sm.btn-danger.btn-icon.waves-effect.waves-light > i.mdi.mdi-delete</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot;󰆴&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>ffb5ae7b-4546-49f9-9411-b9bb3f984729</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mdi mdi-delete</value>
+      <webElementGuid>c2931971-f411-4969-8d92-f199fc8ce187</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;connectionsTable&quot;)/tbody[1]/tr[@class=&quot;odd&quot;]/td[5]/form[@class=&quot;d-inline delete-form&quot;]/button[@class=&quot;btn btn-sm btn-danger btn-icon waves-effect waves-light&quot;]/i[@class=&quot;mdi mdi-delete&quot;]</value>
+      <webElementGuid>0c1e5f3b-357c-4874-be9c-55fec351032f</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//table[@id='connectionsTable']/tbody/tr/td[5]/form/button/i</value>
+      <webElementGuid>3a81ac30-6d29-4c50-b7fd-525eb0bbf809</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//td[5]/form/button/i</value>
+      <webElementGuid>f49ce2e3-fd53-48af-9543-4839a54dc5c0</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

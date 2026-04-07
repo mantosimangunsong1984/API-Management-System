@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Enable APIM Rate Limit</name>
+   <tag></tag>
+   <elementGuidId>bbd500a2-9677-4ca7-85f1-20992413ef5d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='main-wrapper']/div[4]/div/div/div/div/div/div[5]/div/div[2]/table/tbody/tr/td[2]/label/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=row[name=&quot;Enable APIM Rate Limit&quot;i] >> span >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>d0b28b4e-61cf-4d84-90e7-21d1137b2c8c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>switch-toggle-slider</value>
+      <webElementGuid>8034484b-00eb-44c0-83b5-39e2deeaa23a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;main-wrapper&quot;)/div[@class=&quot;content-body&quot;]/div[@class=&quot;container-fluid&quot;]/div[@class=&quot;col-md-12&quot;]/div[@class=&quot;card1 shadow-sm1&quot;]/div[@class=&quot;card-body&quot;]/div[@class=&quot;row g-4&quot;]/div[@class=&quot;col-md-6&quot;]/div[@class=&quot;card h-100 shadow-sm&quot;]/div[@class=&quot;card-body&quot;]/table[@class=&quot;table table-sm align-middle mb-0&quot;]/tbody[1]/tr[1]/td[@class=&quot;text-center&quot;]/label[@class=&quot;switch switch-primary mb-0&quot;]/span[@class=&quot;switch-toggle-slider&quot;]</value>
+      <webElementGuid>1d62ede4-2b02-4e63-882c-0b15cef19ed1</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='main-wrapper']/div[4]/div/div/div/div/div/div[5]/div/div[2]/table/tbody/tr/td[2]/label/span</value>
+      <webElementGuid>688a72f8-6ac7-41ed-96e2-6eec58dddc73</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Enable APIM Rate Limit'])[1]/following::span[1]</value>
+      <webElementGuid>fabcf133-e2a8-4b56-9ac9-b25b8cc06778</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='APIM Limiter Settings'])[1]/following::span[1]</value>
+      <webElementGuid>ea1600d4-cb5a-490f-9d2f-d80481205149</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='APIM Max Attempts'])[1]/preceding::span[3]</value>
+      <webElementGuid>a8ce8ac4-e83c-4f46-9388-468c47f26650</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='APIM Block Duration (minutes)'])[1]/preceding::span[3]</value>
+      <webElementGuid>1a6f60ff-fdbe-4f8a-9774-10e1fb8c4cf0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[5]/div/div[2]/table/tbody/tr/td[2]/label/span</value>
+      <webElementGuid>3390c4b0-def4-44f6-bed4-4f3440cafcd5</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

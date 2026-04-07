@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_Entra ID</name>
+   <tag></tag>
+   <elementGuidId>13fb3ac6-51cc-4318-b5ae-cd9a2987a723</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='directory_directory_type']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#directory_directory_type</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#directory_directory_type</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>d744a4c6-4c5a-432a-ba31-4898f19cfadc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-select</value>
+      <webElementGuid>05ea5a6b-eff7-4f82-9be7-d0abd48054cf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>directory_type</value>
+      <webElementGuid>46cd4401-5243-4bf0-b300-ba1bc8545894</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>directory_directory_type</value>
+      <webElementGuid>4da9cd0f-ab91-4163-9425-56bb6ca22c4f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                                            Entra ID
+                                            On Premise AD
+                                        </value>
+      <webElementGuid>36012f1f-235d-4d30-8d83-811febce7976</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;directory_directory_type&quot;)</value>
+      <webElementGuid>18de9416-1eaf-41b4-a75f-124d4ec34127</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='directory_directory_type']</value>
+      <webElementGuid>2123c317-4e03-47b7-87b8-3aa15b983020</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//form[@id='directoryForm']/div/select</value>
+      <webElementGuid>5b33ea81-1aff-4dd9-a31b-4eaa7c24761e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='*'])[9]/following::select[1]</value>
+      <webElementGuid>27ecb4e8-727e-49ec-89e8-454095f39949</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='*'])[10]/preceding::select[1]</value>
+      <webElementGuid>a29f52c2-5c33-493b-9b4c-e6fb5e3cf2b9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div/div/div/div/form/div/select</value>
+      <webElementGuid>c7ab4ae3-a351-4123-bdf3-ac55f06b06ce</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@name = 'directory_type' and @id = 'directory_directory_type' and (text() = '
+                                            Entra ID
+                                            On Premise AD
+                                        ' or . = '
+                                            Entra ID
+                                            On Premise AD
+                                        ')]</value>
+      <webElementGuid>6f0406fd-0158-4e81-8b29-cb9e6aeefa41</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

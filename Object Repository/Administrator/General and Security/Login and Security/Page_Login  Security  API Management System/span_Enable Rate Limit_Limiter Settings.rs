@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Enable Rate Limit_Limiter Settings</name>
+   <tag></tag>
+   <elementGuidId>d88d282d-d3cf-46e6-8e70-6f04ae882d12</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='main-wrapper']/div[4]/div/div/div/div/div/div[4]/div/div[2]/table/tbody/tr/td[2]/label/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=row[name=&quot;Enable Rate Limit&quot;i] >> span >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>508f7f40-ae21-42e2-8c27-72f675e97eb1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>switch-toggle-slider</value>
+      <webElementGuid>d04caa40-0537-41df-b8d8-b9212d02ae98</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;main-wrapper&quot;)/div[@class=&quot;content-body&quot;]/div[@class=&quot;container-fluid&quot;]/div[@class=&quot;col-md-12&quot;]/div[@class=&quot;card1 shadow-sm1&quot;]/div[@class=&quot;card-body&quot;]/div[@class=&quot;row g-4&quot;]/div[@class=&quot;col-md-6&quot;]/div[@class=&quot;card h-100 shadow-sm&quot;]/div[@class=&quot;card-body&quot;]/table[@class=&quot;table table-sm align-middle mb-0&quot;]/tbody[1]/tr[1]/td[@class=&quot;text-center&quot;]/label[@class=&quot;switch switch-primary mb-0&quot;]/span[@class=&quot;switch-toggle-slider&quot;]</value>
+      <webElementGuid>a22cf315-3a93-4d71-8226-48a870b66a97</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='main-wrapper']/div[4]/div/div/div/div/div/div[4]/div/div[2]/table/tbody/tr/td[2]/label/span</value>
+      <webElementGuid>0126e634-64ff-471e-837a-429d1e895221</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Enable Rate Limit'])[1]/following::span[1]</value>
+      <webElementGuid>8edc7618-72d1-41df-ae7d-cd7d8512c3fe</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Limiter Settings'])[1]/following::span[1]</value>
+      <webElementGuid>e914373a-308d-41c8-8ec0-b757b477e6fe</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Max Login Attempts'])[1]/preceding::span[3]</value>
+      <webElementGuid>bab6e96f-28ce-449c-880c-234545097b25</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Block Duration (minutes)'])[1]/preceding::span[3]</value>
+      <webElementGuid>528cf617-50d9-4bf6-b5f2-8a2e8d90e48d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/div/div[2]/table/tbody/tr/td[2]/label/span</value>
+      <webElementGuid>862bb4a9-ee51-413e-b85d-7605b282bdd9</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

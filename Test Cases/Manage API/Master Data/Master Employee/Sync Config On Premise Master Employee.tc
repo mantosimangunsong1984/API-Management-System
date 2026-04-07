@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Sync Config On Premise Master Employee</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f82dc4c7-70aa-438c-94da-4b267a1307c4</testCaseGuid>
+</TestCaseEntity>

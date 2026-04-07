@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Active_Edit</name>
+   <tag></tag>
+   <elementGuidId>6dc0403a-2d27-4f7e-94d0-d1759d71ff17</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//table[@id='directoriesTable']/tbody/tr/td[6]/button/i</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#directoriesTable > tbody > tr.odd > td:nth-of-type(6) > button.btn.btn-sm.btn-info.btn-icon.btn-edit-record.waves-effect.waves-light > i.mdi.mdi-pencil</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot;󰏫&quot;i] >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>741d61bb-7129-4bb8-8214-ed1c2df1a83a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mdi mdi-pencil</value>
+      <webElementGuid>c7e24979-6e66-4160-b1ae-51b59159541e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;directoriesTable&quot;)/tbody[1]/tr[@class=&quot;odd&quot;]/td[6]/button[@class=&quot;btn btn-sm btn-info btn-icon btn-edit-record waves-effect waves-light&quot;]/i[@class=&quot;mdi mdi-pencil&quot;]</value>
+      <webElementGuid>de9a95e6-52a4-4f3d-9bbf-08eafc994019</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//table[@id='directoriesTable']/tbody/tr/td[6]/button/i</value>
+      <webElementGuid>a54e0343-c096-4ca1-a639-442ccca3bc1d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div/div[2]/div/div/div[2]/div/table/tbody/tr/td[6]/button/i</value>
+      <webElementGuid>b741a37f-a9e4-4fe2-bb0e-08f922ae2a7d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

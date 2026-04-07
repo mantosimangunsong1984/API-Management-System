@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Active_delete</name>
+   <tag></tag>
+   <elementGuidId>00d092e5-71bf-4046-9381-9d9d155dba8d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//table[@id='applicationEmployeeMappingsTable']/tbody/tr/td[5]/form/button/i</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>i.mdi.mdi-delete</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=row[name=&quot;Email Broadcast EBR Directory: PT. MMS Group Indonesia (Entra) Type: Entra Connection: Entra Connection 1 Semua employee Active 󰏫 󰆴&quot;i] >> form >> internal:role=button</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>44e79a74-f21f-4664-a4e7-1d5d95c89f56</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mdi mdi-delete</value>
+      <webElementGuid>704cf2d7-0a9d-4233-8a2e-cac96bda0c48</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;applicationEmployeeMappingsTable&quot;)/tbody[1]/tr[@class=&quot;odd&quot;]/td[5]/form[@class=&quot;d-inline mapping-delete-form&quot;]/button[@class=&quot;btn btn-sm btn-icon btn-danger waves-effect waves-light&quot;]/i[@class=&quot;mdi mdi-delete&quot;]</value>
+      <webElementGuid>bc05bfb4-15fd-45cb-8a82-a0e11c823222</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//table[@id='applicationEmployeeMappingsTable']/tbody/tr/td[5]/form/button/i</value>
+      <webElementGuid>51e53820-8164-497a-aea2-69e6f5f4c07b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//td[5]/form/button/i</value>
+      <webElementGuid>574be521-a135-491c-99fd-6267298105eb</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

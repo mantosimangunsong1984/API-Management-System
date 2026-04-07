@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>textarea_allowed_IPs</name>
+   <tag></tag>
+   <elementGuidId>61b05266-7e89-48b6-82b8-de4902d5759d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//textarea[@id='application_allowed_ips']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#application_allowed_ips</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:attr=[placeholder=&quot;Contoh: 192.168.1.1\\n10.10.10.10&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>textarea</value>
+      <webElementGuid>ab9f0569-da68-48b2-8e27-98913124c709</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-control</value>
+      <webElementGuid>b58aa15d-8ac2-416f-af5e-3b520cbcfb74</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>allowed_ips</value>
+      <webElementGuid>ce961e72-deb2-41cb-a837-d7c2f7be51be</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>application_allowed_ips</value>
+      <webElementGuid>86e75e9d-d919-43b5-8b59-30598ed74b93</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>rows</name>
+      <type>Main</type>
+      <value>2</value>
+      <webElementGuid>01877aed-46b4-4592-9816-cf18989260a2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Contoh: 192.168.1.1\n10.10.10.10</value>
+      <webElementGuid>0931525a-6ade-4f70-b15d-74fea9283ff8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>10.0.10.173
+172.24.4.12
+127.0.0.1
+172.24.4.51</value>
+      <webElementGuid>6fe39e99-892a-49d8-a665-7d44cc852d66</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;application_allowed_ips&quot;)</value>
+      <webElementGuid>6a210788-4205-4a4b-a6d8-13648941bb9d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//textarea[@id='application_allowed_ips']</value>
+      <webElementGuid>de42e720-8b43-4208-9733-a849347144dc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//form[@id='applicationForm']/div[7]/div[4]/textarea</value>
+      <webElementGuid>e74a99e4-3d3a-4b18-93c7-087c5847d73d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Allowed IPs (Multiple, one per line)'])[1]/following::textarea[1]</value>
+      <webElementGuid>e8dbf662-e6f7-4a1d-937a-fcf2e055e059</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Generate'])[1]/following::textarea[1]</value>
+      <webElementGuid>f063b75c-cf60-4901-a060-4628d5409e96</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Active'])[3]/preceding::textarea[1]</value>
+      <webElementGuid>cc2eac6c-8ca4-4bc7-8a85-04a74acc65a3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Simpan'])[2]/preceding::textarea[1]</value>
+      <webElementGuid>cc430486-c9fb-4f46-9c30-7a2a00713173</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/textarea</value>
+      <webElementGuid>934b5e49-4c28-4cc7-823c-d2e417d0b8c9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//textarea[@name = 'allowed_ips' and @id = 'application_allowed_ips' and @placeholder = 'Contoh: 192.168.1.1\n10.10.10.10' and (text() = '10.0.10.173
+172.24.4.12
+127.0.0.1
+172.24.4.51' or . = '10.0.10.173
+172.24.4.12
+127.0.0.1
+172.24.4.51')]</value>
+      <webElementGuid>0eb4fe76-f710-4f58-8304-4c56b8d8fef1</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

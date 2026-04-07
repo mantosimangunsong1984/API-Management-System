@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Download Data Activity Logs</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ce45970d-7d9b-4132-9c2f-a67b3c81a7dc</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Update App Files</name>
+   <tag></tag>
+   <elementGuidId>0336b619-e5f5-4863-b02b-ded2793d2859</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@onclick=&quot;runUpdate('app')&quot;]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>button.btn.btn-outline-secondary.btn-sm.update-btn.waves-effect</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot;󰙵 Update App Files&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>187c2568-b80b-4506-976c-c80a98a9863b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-outline-secondary btn-sm update-btn waves-effect</value>
+      <webElementGuid>f7b73c28-703c-4f09-9510-027185fea217</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>onclick</name>
+      <type>Main</type>
+      <value>runUpdate('app')</value>
+      <webElementGuid>d1c10008-ed3e-4bd7-9fbc-3939ebcbe97c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-original-text</name>
+      <type>Main</type>
+      <value>&lt;span class=&quot;mdi mdi-application-cog me-1&quot;>&lt;/span>Update App Files&lt;div class=&quot;waves-ripple&quot; data-hold=&quot;1775025130462&quot; data-x=&quot;118&quot; data-y=&quot;14.599990844726562&quot; data-scale=&quot;scale(5.13)&quot; data-translate=&quot;translate(0,0)&quot; style=&quot;top:14.599990844726562px;left:118px;-webkit-transform:scale(5.13) translate(0,0);-moz-transform:scale(5.13) translate(0,0);-ms-transform:scale(5.13) translate(0,0);-o-transform:scale(5.13) translate(0,0);transform:scale(5.13) translate(0,0);opacity:1;-webkit-transition-duration:750ms;-moz-transition-duration:750ms;-o-transition-duration:750ms;transition-duration:750ms;&quot;>&lt;/div></value>
+      <webElementGuid>c1adac3f-7e07-46e6-8ff7-9f84d9b0e91b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Update App Files</value>
+      <webElementGuid>292ad746-da65-4d8a-bed4-b05683926f51</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;update-card-body&quot;)/div[@class=&quot;d-flex flex-wrap gap-2 mb-2&quot;]/button[@class=&quot;btn btn-outline-secondary btn-sm update-btn waves-effect&quot;]</value>
+      <webElementGuid>34f8947b-2edb-479e-954f-e6b1d4764509</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@onclick=&quot;runUpdate('app')&quot;]</value>
+      <webElementGuid>c4e44e8b-fe1c-4afb-bc9c-4efa5a8eae9c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='update-card-body']/div/button</value>
+      <webElementGuid>e17b77fa-0f38-4b23-bf4f-3f17bbaa81d9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Unknown'])[1]/following::button[2]</value>
+      <webElementGuid>62c6571c-650f-4f6d-838e-6dfe9690dbf4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='MMSGI Development Kit'])[1]/following::button[2]</value>
+      <webElementGuid>228860e0-5f78-41b8-97a8-aedaa4452c2c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Update Routes'])[1]/preceding::button[1]</value>
+      <webElementGuid>06914062-8540-484f-8a77-2a7f690b8aa2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Update Migrations &amp; Seeders'])[1]/preceding::button[2]</value>
+      <webElementGuid>8de2eee4-cc16-4c60-b86e-6844f15d822a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Update App Files']/parent::*</value>
+      <webElementGuid>cfa7dc4d-72e9-4981-a283-ecbba860f222</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/button</value>
+      <webElementGuid>81aee9ba-03c0-4d9b-ba7c-68a2121bf606</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[(text() = 'Update App Files' or . = 'Update App Files')]</value>
+      <webElementGuid>910d6f07-a0bb-48b1-9010-177150d24be1</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

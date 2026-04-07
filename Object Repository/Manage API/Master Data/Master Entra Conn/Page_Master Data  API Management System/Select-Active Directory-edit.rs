@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Select-Active Directory-edit</name>
+   <tag></tag>
+   <elementGuidId>6b585f68-8214-41dd-93c5-12865c06b533</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='connection_master_active_directory_id']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#connection_master_active_directory_id</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#connection_master_active_directory_id</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>c594ab76-be67-4444-b9fb-4e03e5984ca2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-select</value>
+      <webElementGuid>024c4b9e-1b4e-4198-a04c-d1314aabfc44</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>master_active_directory_id</value>
+      <webElementGuid>639f6fa0-b15f-4aab-bff8-3fae6521449e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>connection_master_active_directory_id</value>
+      <webElementGuid>6456225f-c923-4b51-9096-f259510298e1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                                            - Select Active Directory -
+                                                                                                                                                PT. MMS Group Indonesia (Entra)
+                                                                                                                                                                                                                                </value>
+      <webElementGuid>df6507cc-8f80-4142-8cb0-a132f5cac4e6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;connection_master_active_directory_id&quot;)</value>
+      <webElementGuid>89286fd4-8efa-44a6-8c83-b8e5995a732f</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='connection_master_active_directory_id']</value>
+      <webElementGuid>ac3c6bbd-8ee4-446e-a7ac-98c7632229a0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//form[@id='connectionForm']/div/select</value>
+      <webElementGuid>827d012b-e079-4a9f-9fdf-6819f298730b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='*'])[15]/following::select[1]</value>
+      <webElementGuid>78b76176-4350-42d4-a40d-49f0f538d699</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='*'])[16]/preceding::select[1]</value>
+      <webElementGuid>1c149fd3-7fcd-442a-8e24-8e999716d4d4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/div/div/div/div/form/div/select</value>
+      <webElementGuid>55a4fd4f-9e57-40b0-a2f6-c51d9193919a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@name = 'master_active_directory_id' and @id = 'connection_master_active_directory_id' and (text() = '
+                                            - Select Active Directory -
+                                                                                                                                                PT. MMS Group Indonesia (Entra)
+                                                                                                                                                                                                                                ' or . = '
+                                            - Select Active Directory -
+                                                                                                                                                PT. MMS Group Indonesia (Entra)
+                                                                                                                                                                                                                                ')]</value>
+      <webElementGuid>61d6fbf3-d5ae-45da-acc3-c6c65c13649a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

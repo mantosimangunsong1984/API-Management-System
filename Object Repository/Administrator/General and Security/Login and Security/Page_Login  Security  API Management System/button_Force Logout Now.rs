@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Force Logout Now</name>
+   <tag></tag>
+   <elementGuidId>625c07c4-900f-43a9-a00c-8ed2e35ca62f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='forceLogoutBtn']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#forceLogoutBtn</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot;󰐥 Force Logout Now&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>aa6b2cc7-e7e6-4e57-88b1-6d0e4906886d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>28f2d156-4076-45e4-a22a-217058006c81</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>forceLogoutBtn</value>
+      <webElementGuid>4c450456-853d-4011-adc6-db9a0c5d96a6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-outline-danger btn-sm waves-effect</value>
+      <webElementGuid>472e427d-37c6-4bb0-98ad-ba0af635c035</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                       Force Logout Now
+                    </value>
+      <webElementGuid>bd192b89-b22e-4b44-bed1-e9466d91e806</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;forceLogoutBtn&quot;)</value>
+      <webElementGuid>3a0ffe06-5915-46ed-a58e-9fd0b4739b0a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@id='forceLogoutBtn']</value>
+      <webElementGuid>16396773-4229-47c1-b550-4a10a629714e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='main-wrapper']/div[4]/div/div/div/div/div/div[3]/div/div[2]/form/div[2]/div/button</value>
+      <webElementGuid>44921640-2095-46e0-94a0-47060cb2bfc0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Force Logout Semua User'])[1]/following::button[1]</value>
+      <webElementGuid>3c7dab74-9fae-430c-a011-b3ab982d70fe</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='User akan otomatis logout setelah tidak aktif selama waktu ini.'])[1]/following::button[1]</value>
+      <webElementGuid>ea263ab1-195b-49ee-a448-3cb2ee8f02a3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Gunakan untuk memutus semua sesi aktif secara paksa.'])[1]/preceding::button[1]</value>
+      <webElementGuid>173f70c0-878e-4f1b-98c4-32df0657c36d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Limiter Settings'])[1]/preceding::button[1]</value>
+      <webElementGuid>505ecc32-1ddf-4c2e-9eb4-63ffa95e99c6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Force Logout Now']/parent::*</value>
+      <webElementGuid>fd29e5d9-df0e-4e56-b7e7-2e2cbbac2739</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/button</value>
+      <webElementGuid>ede2a7ef-8c17-4b6e-9f81-712124203508</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and @id = 'forceLogoutBtn' and (text() = '
+                       Force Logout Now
+                    ' or . = '
+                       Force Logout Now
+                    ')]</value>
+      <webElementGuid>20ec925d-f8a3-49c9-8002-60530d7af237</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

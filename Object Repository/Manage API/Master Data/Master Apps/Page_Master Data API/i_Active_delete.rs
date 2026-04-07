@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Active_delete</name>
+   <tag></tag>
+   <elementGuidId>29cc491f-6de3-4ae6-8e9a-a1bdbe736c51</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//table[@id='applicationsTable']/tbody/tr/td[8]/form/button/i</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>td:nth-of-type(8) > form.d-inline.delete-form > button.btn.btn-sm.btn-danger.btn-icon.waves-effect.waves-light > i.mdi.mdi-delete</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=row[name=&quot;EBR Email Broadcast API Management 1 firman No expiry Credential Set 1 employee Kelola mapping employee PT MMS Group Indonesia Active 󰏫 󰆴&quot;i] >> form >> internal:role=button</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>f6a2bdc7-8e7b-4ae1-96ab-bc7a7d0d5839</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mdi mdi-delete</value>
+      <webElementGuid>df9186f7-adb2-4e8c-9563-bfb7af3a251b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;applicationsTable&quot;)/tbody[1]/tr[@class=&quot;odd&quot;]/td[8]/form[@class=&quot;d-inline delete-form&quot;]/button[@class=&quot;btn btn-sm btn-danger btn-icon waves-effect waves-light&quot;]/i[@class=&quot;mdi mdi-delete&quot;]</value>
+      <webElementGuid>176592e9-fd09-4d6f-acd4-3d7bd197eb6d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//table[@id='applicationsTable']/tbody/tr/td[8]/form/button/i</value>
+      <webElementGuid>0187f91c-fe24-4ef5-b204-0e6b0cd7bbe3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//td[8]/form/button/i</value>
+      <webElementGuid>6edccd2d-dfa4-4aab-8c64-fc2e12ae969e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

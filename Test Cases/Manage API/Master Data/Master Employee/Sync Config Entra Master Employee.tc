@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Sync Config Entra Master Employee</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f1f203a9-3e1b-48e3-8b4c-a3c2fe9738ff</testCaseGuid>
+</TestCaseEntity>
